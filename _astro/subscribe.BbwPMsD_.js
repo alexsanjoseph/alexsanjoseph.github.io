@@ -1,0 +1,1 @@
+const t="subscribe-toast-subscribed";function s(){document.addEventListener("submit",e=>{e.target instanceof HTMLFormElement&&e.target.matches(".subscribe-form")&&localStorage.setItem(t,"1")})}export{t as S,s as r};
